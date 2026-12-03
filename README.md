@@ -40,6 +40,7 @@ Currently finishing my degree in Multiplatform Application Development (DAM) and
 
 * **Higher Technician in Multiplatform Application Development (DAM)** — IES Trassierra *(2025 – Present)*
 * **Software Architecture Course** — University of Córdoba *(2025)* — *Clean Code, Hexagonal Architecture, DDD, and JUnit.*
+* * **LeetCode:** Practicing data structures and algorithmic problem-solving.
 
 ---
 
@@ -47,4 +48,3 @@ Currently finishing my degree in Multiplatform Application Development (DAM) and
 
 * **LinkedIn:** [linkedin.com/in/alberto-muñoz](www.linkedin.com/in/albertmnz07) 
 * **Email:** albertomunoz.0803@gmail.com
-* **LeetCode:** Practicing data structures and algorithmic problem-solving.
