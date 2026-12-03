@@ -45,6 +45,6 @@ Currently finishing my degree in Multiplatform Application Development (DAM) and
 
 ### Connect
 
-* **LinkedIn:** [linkedin.com/in/alberto-muñoz](https://www.linkedin.com) *(Update with your exact handle)*
+* **LinkedIn:** [linkedin.com/in/alberto-muñoz](www.linkedin.com/in/albertmnz07) 
 * **Email:** albertomunoz.0803@gmail.com
 * **LeetCode:** Practicing data structures and algorithmic problem-solving.
