@@ -1,42 +1,50 @@
-<h1 align="center">Hi, I am Alberto</h1>
-<h3 align="center">Multiplatform Application Development in IES Trassierra</h3>
+# Alberto Muñoz Sánchez
 
-<h3>My Developer Profile</h3>
+**Backend Software Developer** · Focused on clean architecture, maintainable code, and scalable APIs.
 
-<p>This repository is a special repository created to describe my personal developer
-profile and skills. I am still learning many concepts related to these technologies,
-but my knowledge is growing day by day.</p>
+Currently finishing my degree in Multiplatform Application Development (DAM) and seeking **Junior Backend Developer** opportunities where I can contribute to robust software systems and continue growing alongside experienced engineering teams.
 
-<h3>Skills learned in class</h3>
-<ul>
-  <li>Java</li>
-  <li>SQL(MySQL)</li>
-  <li>UML Diagrams</li>
-  <li>Web development stack: HTML, CSS and JavaScript</li>
-</ul>
+---
 
-<h3>Skills learned on my own</h3>
-<ul>
-  <li>User interfaces with swing(Java)</li>
-  <li>Version control with Git</li>
-  <li>Spring Boot framework</li>
-  <li>Clean Architecture</li>
-  <li>Javadoc for documentation</li>
-  <li>Testing with JUnit</li>
-</ul>
+### Core Focus & Stack
 
-<h2>About me</h2>
-<p>Recently, I have been taking voluntary classes of software architecture at the University of Cordoba. I have learned a lot about this field, focusing particularly 
-on Hexagonal Architecture and Test-Driven Development(TDD).</p>
+* **Backend & Languages:** Java, Spring Boot, Python, C#, SQL
+* **Architecture & Quality:** Hexagonal Architecture, Domain-Driven Design (DDD), Clean Code, Unit Testing (JUnit), Linting
+* **Databases:** PostgreSQL, MySQL, MongoDB
+* **DevOps & Tools:** Git, GitHub, Docker, Maven, Make, Linux
 
-<p>You can see this progress in my project "AppWithTesting", where I am learning to 
-handle concepts like repositories, value objects, SOLID principles, etc.</p>
+---
 
-<h3>What do I want to contribute to the sector?</h3>
-<p>I keep working with all the technologies mentioned previously, and I want to keep learning as much as I can with the objective of becoming a better programmer</p>
+### Highlighted Experience
 
-<p>I consider myself a proactive person, who always wants to work on any problem and find the best solution. Also, I would like to learn from experienced professionals
-across different IT sectors.</p>
+**Backend & Web Developer Intern — Emacsa (Operations Dept.)**  
+*May 2026 – June 2026*  
+* Engineered an end-to-end web application from scratch to digitalize truck weighing operations.
+* Built the backend in **Python** to handle business logic and data processing, paired with a **JavaScript** frontend.
+* Integrated the platform with legacy third-party software via automated command execution and custom data formatting.
 
-<p>Contact: albertomunoz.0803@gmail.com</p>
-<p>My main project: <a href="https://github.com/Albertmnz07/AppWithTesting" target="_blank">AppWithTesting - Java project focused on Clean Architecture and TDD</a></p>
+**Emacsa First Hackathon**  
+*April 2026*  
+* Collaborated with industry professionals to design and pitch technical improvement proposals for municipal water infrastructure operations.
+
+---
+
+### Featured Projects
+
+* **[AppWithTesting](https://github.com/Albertmnz07/AppWithTesting)** — Hand-crafted implementation of **Hexagonal Architecture** and **DDD** principles in Java, backed by a comprehensive **JUnit** test suite to ensure domain isolation and reliability. *(Includes a terminal UI built with Lanterna).*
+* **[FamilyAppPro](https://github.com/Albertmnz07/FamilyAppPro)** — Active project exploring AI-assisted/agentic development workflows alongside modern engineering practices: **Docker** containerization, automated testing, linting pipelines, and **Make** build automation.
+
+---
+
+### Education & Certifications
+
+* **Higher Technician in Multiplatform Application Development (DAM)** — IES Trassierra *(2025 – Present)*
+* **Software Architecture Course** — University of Córdoba *(2025)* — *Clean Code, Hexagonal Architecture, DDD, and JUnit.*
+
+---
+
+### Connect
+
+* **LinkedIn:** [linkedin.com/in/alberto-muñoz](https://www.linkedin.com) *(Update with your exact handle)*
+* **Email:** albertomunoz.0803@gmail.com
+* **LeetCode:** Practicing data structures and algorithmic problem-solving.
